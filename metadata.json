@@ -1,0 +1,5 @@
+{
+  "name": "AllergyScan",
+  "description": "Scan food barcodes to identify ingredients and allergens using AI.",
+  "requestFramePermissions": ["camera"]
+}
